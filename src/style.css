@@ -1,0 +1,147 @@
+HTML,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0px;
+    border: 0;
+    overflow: hidden;
+    /*  Disable scrollbars */
+    display: block;
+    /* No floating content on sides */
+}
+
+.container {
+    position: relative;
+}
+
+li {
+    margin-bottom: 2px;
+    user-select: none;
+    font-size: 0.83vw;
+}
+
+#gl-canvas {
+    z-index: 1;
+    width: 100vw;
+    height: 100vh;
+}
+
+#Command-header {
+    position: absolute;
+    top: 0vh;
+    left: 0.3vw;
+    z-index: 3;
+    color: white;
+    background: transparent;
+    user-select: none;
+    font-size: 1vw;
+}
+
+#command-list {
+    position: absolute;
+    top: 1.5vh;
+    left: 0.6vw;
+    z-index: 2;
+    color: white;
+    background: transparent;
+    padding: 0.5vw;
+    user-select: none;
+    font-size: 0.83vw;
+}
+
+
+
+#data-list {
+    position: absolute;
+    bottom: 27.7vh;
+    left: 0.6vw;
+    z-index: 2;
+    color: white;
+    background: transparent;
+    padding: 0.5vw;
+    user-select: none;
+    font-size: 0.83vw;
+}
+
+#data-header {
+    position: absolute;
+    bottom: 36.5vh;
+    left: 0.3vw;
+    z-index: 3;
+    color: white;
+    background: transparent;
+    user-select: none;
+    font-size: 1vw;
+}
+
+#changeButton {
+    position: absolute;
+    background-color: dimgrey;
+    color: white;
+    bottom: 27.5vh;
+    left: 0.2vw;
+    z-index: 3;
+    font-size: 0.75vw;
+    padding: 0.1vw 0.2vw;
+    user-select: none;
+}
+
+#clearCurrent {
+    position: absolute;
+    background-color: dimgray;
+    color: white;
+    bottom: 24.8vh;
+    left: 0.2vw;
+    z-index: 3;
+    font-size: 0.75vw;
+    padding: 0.1vw 0.2vw;
+    user-select: none;
+}
+
+#minusSpeed {
+    position: absolute;
+    background-color: dimgray;
+    color: white;
+    bottom: 22vh;
+    left: 0.2vw;
+    z-index: 3;
+    font-size: 0.75vw;
+    padding: 0.1vw 0.2vw;
+    user-select: none;
+}
+
+#plusSpeed {
+    position: absolute;
+    background-color: dimgray;
+    color: white;
+    bottom: 22vh;
+    left: 1.4vw;
+    z-index: 3;
+    font-size: 0.75vw;
+    padding: 0.1vw 0.2vw;
+    user-select: none;
+}
+
+#minusSegs {
+    position: absolute;
+    background-color: dimgray;
+    color: white;
+    bottom: 22vh;
+    left: 2.6vw;
+    z-index: 3;
+    font-size: 0.75vw;
+    padding: 0.1vw 0.2vw;
+    user-select: none;
+}
+
+#plusSegs {
+    position: absolute;
+    background-color: dimgray;
+    color: white;
+    bottom: 22vh;
+    left: 3.8vw;
+    z-index: 3;
+    font-size: 0.75vw;
+    padding: 0.1vw 0.2vw;
+    user-select: none;
+}
